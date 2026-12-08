@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 12
+================================================================================
+
+EXPERIMENT NO.: 12
+TITLE         : Hands-on Virtualization: Creating and Operating a Guest Virtual Machine
+
+AIM:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+CONCEPT OVERVIEW:
+Running an isolated guest OS on top of a host machine using a Type-2 hypervisor (Oracle VirtualBox), allocating virtual CPU cores, RAM, and virtual storage, and verifying hypervisor detection inside the guest.
+================================================================================

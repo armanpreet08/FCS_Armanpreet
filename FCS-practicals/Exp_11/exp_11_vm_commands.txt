@@ -1,0 +1,8 @@
+# Experiment 11: Cloud VM Setup & Basic Linux Operations
+
+hostname
+ip addr show
+systemctl is-active ssh
+sudo apt update
+df -h
+uptime

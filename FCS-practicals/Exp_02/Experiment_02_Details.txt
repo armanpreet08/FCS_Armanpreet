@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 02
+================================================================================
+
+EXPERIMENT NO.: 2
+TITLE         : Core Linux OS Commands for Filesystem Navigation, Manipulation & Lookup
+
+AIM:
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm), and Viewing (cat, less), whereis, whatis and their options
+
+CONCEPT OVERVIEW:
+Traversing directories with ls and cd, creating/inspecting text files with cat and less, duplicating/renaming/removing files via cp, mv, rm, and querying binary paths and one-line manual summaries using whereis and whatis.
+================================================================================

@@ -1,0 +1,13 @@
+# Experiment 07: Local Git Version Control Workflow
+
+mkdir local_repo_practice
+cd local_repo_practice
+git init
+git config user.name "Student Name"
+git config user.email "student@example.com"
+echo "# Fundamentals of Computer Science Lab" > README.md
+git status
+git add README.md
+git commit -m "Initial commit with README"
+git log --stat
+git log --oneline

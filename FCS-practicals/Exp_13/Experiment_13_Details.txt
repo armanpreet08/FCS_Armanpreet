@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 13
+================================================================================
+
+EXPERIMENT NO.: 13
+TITLE         : System Resource & Performance Profiling (top, htop, vmstat, iostat, free)
+
+AIM:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring command such As top, htop, vmstat, iostat and free
+
+CONCEPT OVERVIEW:
+Evaluating live system bottlenecks across CPU scheduling, active process threads, RAM/swap consumption, virtual memory paging, and block storage I/O rates.
+================================================================================

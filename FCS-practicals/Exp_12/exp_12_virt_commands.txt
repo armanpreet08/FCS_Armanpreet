@@ -1,0 +1,6 @@
+# Experiment 12: Virtualization Verification Commands
+
+systemd-detect-virt
+lscpu | grep -i "hypervisor\|virtualization"
+lspci
+free -h

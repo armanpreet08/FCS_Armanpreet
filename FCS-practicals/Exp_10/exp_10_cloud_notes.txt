@@ -1,0 +1,13 @@
+# Experiment 10: Cloud Service & Deployment Models
+
+1. Cloud Service Models:
+   - IaaS (Infrastructure as a Service): On-demand virtual servers, storage, and networks (e.g., AWS EC2, Azure Virtual Machines).
+   - PaaS (Platform as a Service): Managed runtime & deployment environment without OS maintenance (e.g., Google App Engine, Render).
+   - SaaS (Software as a Service): End-user applications delivered over the web (e.g., Google Workspace, GitHub).
+
+2. Cloud Deployment Models:
+   - Public Cloud, Private Cloud, Hybrid Cloud, Community Cloud.
+
+3. Environment Verification Commands:
+uname -a
+lscpu | head -n 10

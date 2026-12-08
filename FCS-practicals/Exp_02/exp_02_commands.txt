@@ -1,0 +1,18 @@
+# Experiment 02: Basic Linux OS Commands
+
+ls -lh
+ls -a
+mkdir workspace_test
+cd workspace_test
+cat > notes.txt
+# (enter sample text, then press Ctrl+D)
+cat notes.txt
+cat -b notes.txt
+less notes.txt
+cp -v notes.txt notes_backup.txt
+mv -v notes_backup.txt archive_notes.txt
+rm -v archive_notes.txt notes.txt
+cd ..
+rmdir workspace_test
+whereis make
+whatis cp
