@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 07
+================================================================================
+
+EXPERIMENT NO.: 7
+TITLE         : Introduction to Version Control & Core Local Git Workflow
+
+AIM:
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.
+
+CONCEPT OVERVIEW:
+Tracking file revisions locally through Git's three-stage architecture: Working Tree, Staging Index (git add), and Local Repository history (git commit, git status, git log).
+================================================================================

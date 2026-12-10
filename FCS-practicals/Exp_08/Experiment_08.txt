@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 08
+================================================================================
+
+EXPERIMENT NO.: 8
+TITLE         : Linux CLI Operations for File Inspection, Line Counting & Built-in Documentation
+
+AIM:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+CONCEPT OVERVIEW:
+Using terminal filters and pagers (head, tail, wc, less) to inspect text files without opening an editor, and accessing command syntax references via --help and man.
+================================================================================
